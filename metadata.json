@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Frontline",
+  "description": "A high-performance responsive sci-fi gaming home page with an animated cinematic background, HUD telemetry, and immersive game modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
